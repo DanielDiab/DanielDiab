@@ -154,7 +154,7 @@ trance bassline presses into a vinyl record. Live in TouchDesigner with Arduino.
 |---|---|
 | **Anthropic** | Model Context Protocol: Advanced Topics · Introduction to MCP · Claude Code in Action · AI Fluency: Framework & Foundations · Claude 101 |
 | **NVIDIA** | Fundamentals of Deep Learning · Rapid Application Development with LLMs |
-| **AWS** | Cloud Practitioner Essentials |
+| **AWS** | Cloud Practitioner Essentials (course) |
 | **Microsoft** | Design Multi-Agent Memory Architectures with Azure Cosmos DB · AI Fluency |
 | **CU Boulder** | Databases for Data Scientists · Relational Database Design · SQL |
 
