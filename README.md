@@ -12,8 +12,8 @@
 I build AI agents and the machinery that makes them trustworthy: evaluation gates,
 guardrails, traces and cost controls. Then I ship them, from the ingestion pipeline to the
 agent people actually talk to. Systems and Computing Engineering at Universidad de los
-Andes, Bogotá. My AI lead automation contributed to a **35% increase in client sales** as a
-freelancer.
+Andes, Bogotá. As a freelancer, I built AI lead automation that contributed to a
+**35% increase in client sales**.
 
 <img src="assets/proof.svg" width="100%" alt="1st in Colombia at IEEEXtreme 19.0. 6 MCP servers behind one runtime in Charter. 25% lower LLM operating cost for a freelance client. 70+ members in the IEEE chapter I lead.">
 
