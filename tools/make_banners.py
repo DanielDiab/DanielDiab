@@ -217,25 +217,19 @@ def proof():
 
 # -------------------------------------------------------------------------------- footer
 def footer():
-    H = 320
+    H = 270
     body = [f'<rect width="{W}" height="{H}" fill="{INDIGO}"/>']
     t, _ = text_paths("CONTACT", 48, 54, 15, WHITE, wdth=100, wght=600, track=0.12)
     body.append(f'<g opacity=".7">{t}</g>')
-    _, w1, _ = shape("OPEN TO AI/ML AND", 150, 800, 100)
-    size = (W - 96) / w1 * 100 * 0.8
-    l1, _ = text_paths("OPEN TO AI/ML AND", 48, 84 + size * 0.95, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.1, step=0.03)
-    l2, _ = text_paths("FULL-STACK ROLES", 48, 84 + size * 1.85, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.3, step=0.03)
+    _, w1, _ = shape("ROLES AND AI PROJECTS", 150, 800, 100)
+    size = (W - 96) / w1 * 100
+    l1, _ = text_paths("OPEN TO REMOTE", 48, 84 + size * 0.95, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.1, step=0.03)
+    l2, _ = text_paths("ROLES AND AI PROJECTS", 48, 84 + size * 1.85, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.3, step=0.03)
     body.append(f'<clipPath id="f1"><rect x="0" y="{84 + size * 0.95 - size * 0.8}" width="{W}" height="{size * 0.84}"/></clipPath>'
                 f'<clipPath id="f2"><rect x="0" y="{84 + size * 1.85 - size * 0.8}" width="{W}" height="{size * 0.84}"/></clipPath>'
                 f'<g clip-path="url(#f1)">{l1}</g><g clip-path="url(#f2)">{l2}</g>')
-    y = H - 44
-    body.append(f'<circle class="pulse" cx="58" cy="{y - 8}" r="9" fill="{GOLD}"/>')
-    t, _ = text_paths("FROM DECEMBER 2026", 80, y, 22, GOLD, wdth=125, wght=800)
-    body.append(t)
-    css = (f".rise{{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}}@keyframes rise{{from{{transform:translateY({size:.0f}px)}}to{{transform:none}}}}"
-           ".pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out infinite}"
-           "@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.6)}}")
-    return svg(H, "".join(body), css, "Open to AI/ML and full-stack roles from December 2026.")
+    css = (f".rise{{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}}@keyframes rise{{from{{transform:translateY({size:.0f}px)}}to{{transform:none}}}}")
+    return svg(H, "".join(body), css, "Open to remote roles and AI projects.")
 
 
 for name, fn in [("header", header), ("marquee", marquee), ("proof", proof), ("footer", footer)]:

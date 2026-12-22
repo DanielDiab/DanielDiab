@@ -1,10 +1,10 @@
-<a href="https://danieldiab.github.io"><img src="assets/header.svg" width="100%" alt="Daniel Diab. AI engineer: agents, RAG, evaluation, guardrails, MCP servers, full-stack."></a>
+<a href="https://danieldiab.github.io/?ref=github"><img src="assets/header.svg" width="100%" alt="Daniel Diab. AI engineer: agents, RAG, evaluation, guardrails, MCP servers, full-stack."></a>
 <img src="assets/marquee.svg" width="100%" alt="Skills: LangGraph, MCP, RAG, evals, guardrails, Claude API, Ollama, Swift, Python, TypeScript, Next.js, React, OKLCH, TouchDesigner, pygame, AWS">
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-danieldiab.github.io-cda247?style=flat-square)](https://danieldiab.github.io)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez-427523347)
+[![Portfolio](https://img.shields.io/badge/Portfolio-danieldiab.github.io-cda247?style=flat-square)](https://danieldiab.github.io/?ref=github)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez/)
 [![Email](https://img.shields.io/badge/diabgonzalez9%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:diabgonzalez9@gmail.com)
 
 </div>
@@ -12,7 +12,8 @@
 I build AI agents and the machinery that makes them trustworthy: evaluation gates,
 guardrails, traces and cost controls. Then I ship them, from the ingestion pipeline to the
 agent people actually talk to. Systems and Computing Engineering at Universidad de los
-Andes, Bogotá. **+35% client sales** from the AI lead automation I built as a freelancer.
+Andes, Bogotá. As a freelancer, I built AI lead automation that contributed to a
+**35% increase in client sales**.
 
 <img src="assets/proof.svg" width="100%" alt="1st in Colombia at IEEEXtreme 19.0. 6 MCP servers behind one runtime in Charter. 25% lower LLM operating cost for a freelance client. 70+ members in the IEEE chapter I lead.">
 
@@ -32,7 +33,7 @@ Andes, Bogotá. **+35% client sales** from the AI lead automation I built as a f
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://danieldiab.github.io/work/kith/"><img src="https://danieldiab.github.io/img/kith-today.png" alt="Kith answering “what do I have today?” on the device, with its trace open" width="100%"></a>
+<a href="https://danieldiab.github.io/work/kith/?ref=github"><img src="https://danieldiab.github.io/img/kith-today.webp" alt="Kith answering “what do I have today?” on the device, with its trace open" width="100%"></a>
 
 #### [Kith](https://github.com/DanielDiab/Kith)
 
@@ -47,12 +48,12 @@ Real models, nothing leaving the Mac: quality suite **6/10 → 11/11**, red-team
 
 `Swift` `SwiftUI` `Foundation Models` `MCP` `Ollama` `Claude API`
 
-[Code](https://github.com/DanielDiab/Kith) · [Case study](https://danieldiab.github.io/work/kith/)
+[Code](https://github.com/DanielDiab/Kith) · [Case study](https://danieldiab.github.io/work/kith/?ref=github)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://danieldiab.github.io/work/charter/"><img src="https://danieldiab.github.io/img/charter-gate.png" alt="charter evaluar: an agent passing its own suite, the red-team suite and its budget" width="100%"></a>
+<a href="https://danieldiab.github.io/work/charter/?ref=github"><img src="https://danieldiab.github.io/img/charter-gate.webp" alt="charter evaluar: an agent passing its own suite, the red-team suite and its budget" width="100%"></a>
 
 #### [Charter](https://github.com/DanielDiab/Charter)
 
@@ -66,14 +67,14 @@ Billing agent suite **80% → 100%**. 85 tests that run without a model. Fully l
 
 `Python` `LangGraph` `MCP` `Evals` `Guardrails`
 
-[Code](https://github.com/DanielDiab/Charter) · [Case study](https://danieldiab.github.io/work/charter/)
+[Code](https://github.com/DanielDiab/Charter) · [Case study](https://danieldiab.github.io/work/charter/?ref=github)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://danieldiab.github.io/work/stochastic/"><img src="https://danieldiab.github.io/img/stochastic.jpg" alt="Stochastic dashboard with a written hold call for Bitcoin" width="100%"></a>
+<a href="https://danieldiab.github.io/work/stochastic/?ref=github"><img src="https://danieldiab.github.io/img/stochastic.jpg" alt="Stochastic dashboard with a written hold call for Bitcoin" width="100%"></a>
 
 #### [Stochastic](https://stochastic-beta.vercel.app)
 
@@ -85,12 +86,12 @@ Neither model beats "no change" on daily crypto, so every chart draws that line.
 
 `Python` `Flask` `statsmodels` `scikit-learn` `Backtesting`
 
-[Live](https://stochastic-beta.vercel.app) · [Case study](https://danieldiab.github.io/work/stochastic/)
+[Live](https://stochastic-beta.vercel.app) · [Case study](https://danieldiab.github.io/work/stochastic/?ref=github)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://danieldiab.github.io/work/chromatic/"><img src="https://danieldiab.github.io/img/chromatic.jpg" alt="CHRO/MATIC landing page" width="100%"></a>
+<a href="https://danieldiab.github.io/work/chromatic/?ref=github"><img src="https://danieldiab.github.io/img/chromatic.jpg" alt="CHRO/MATIC landing page" width="100%"></a>
 
 #### [CHRO/MATIC](https://chro-matic.vercel.app)
 
@@ -101,7 +102,7 @@ Dictionary.
 
 `React` `TypeScript` `Tailwind` `OKLCH` `a11y`
 
-[Live](https://chro-matic.vercel.app) · [Case study](https://danieldiab.github.io/work/chromatic/)
+[Live](https://chro-matic.vercel.app) · [Case study](https://danieldiab.github.io/work/chromatic/?ref=github)
 
 </td>
 </tr>
@@ -122,7 +123,7 @@ state machines for every actor, and every number in JSON. Inspired by *Defender*
 </td>
 <td width="50%" valign="top">
 
-<a href="https://danieldiab.github.io/work/paco/"><img src="https://danieldiab.github.io/img/paco-particles.jpg" alt="PACO: a scanned penguin figurine rendered as blue particles" width="100%"></a>
+<a href="https://danieldiab.github.io/work/paco/?ref=github"><img src="https://danieldiab.github.io/img/paco-particles.jpg" alt="PACO: a scanned penguin figurine rendered as blue particles" width="100%"></a>
 
 **[PACO](https://www.behance.net/gallery/245644523/PACO-Metamorfosis-de-Frecuencia)** ·
 a real figurine, scanned with photogrammetry, that a knob breaks into particles and a
@@ -153,14 +154,14 @@ trance bassline presses into a vinyl record. Live in TouchDesigner with Arduino.
 |---|---|
 | **Anthropic** | Model Context Protocol: Advanced Topics · Introduction to MCP · Claude Code in Action · AI Fluency: Framework & Foundations · Claude 101 |
 | **NVIDIA** | Fundamentals of Deep Learning · Rapid Application Development with LLMs |
-| **AWS** | Cloud Practitioner Essentials |
+| **AWS** | Cloud Practitioner Essentials (course) |
 | **Microsoft** | Design Multi-Agent Memory Architectures with Azure Cosmos DB · AI Fluency |
 | **CU Boulder** | Databases for Data Scientists · Relational Database Design · SQL |
 
-<img src="assets/footer.svg" width="100%" alt="Open to AI/ML and full-stack roles from December 2026.">
+<img src="assets/footer.svg" width="100%" alt="Open to remote roles and AI projects.">
 
 <div align="center">
 
-[danieldiab.github.io](https://danieldiab.github.io) · [LinkedIn](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez-427523347) · [diabgonzalez9@gmail.com](mailto:diabgonzalez9@gmail.com)
+[danieldiab.github.io](https://danieldiab.github.io/?ref=github) · [LinkedIn](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez/) · [diabgonzalez9@gmail.com](mailto:diabgonzalez9@gmail.com)
 
 </div>
