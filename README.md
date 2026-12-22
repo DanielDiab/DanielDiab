@@ -63,7 +63,7 @@ and cross-customer PII suites at 100%, and cost and latency against budget. Six 
 servers, an output guard that checks every figure against tool results, an OpenAI-compatible
 API, and an Architect agent that creates new agents from an interview.
 
-Billing agent suite **80% → 100%**. 85 tests that run without a model. Fully local on Ollama.
+Billing agent passes its suite: **15/15 cases**. 85 tests that run without a model. Fully local on Ollama.
 
 `Python` `LangGraph` `MCP` `Evals` `Guardrails`
 
