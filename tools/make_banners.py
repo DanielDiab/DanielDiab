@@ -168,29 +168,6 @@ def header():
     return svg(H, "".join(body), css, "Daniel Diab. AI engineer: agents, RAG, evaluation, guardrails, MCP servers, full-stack.")
 
 
-# ------------------------------------------------------------------------------ marquee
-def marquee():
-    H = 150
-    rows = [
-        ("LANGGRAPH · MCP · RAG · EVALS · GUARDRAILS · CLAUDE API · OLLAMA · SWIFT · ", -1, 38),
-        ("PYTHON · TYPESCRIPT · NEXT.JS · REACT · OKLCH · TOUCHDESIGNER · PYGAME · AWS · ", 1, 46),
-    ]
-    body = [f'<rect width="{W}" height="{H}" fill="{GOLD}"/>']
-    css = ""
-    for r, (txt, direction, dur) in enumerate(rows):
-        _, cw, _ = shape(txt, 150, 800, 44)
-        reps = int(W // cw) + 2
-        base = 62 + r * 62
-        copies = "".join(text_paths(txt, i * cw, base, 44, INK, wdth=150, wght=800)[0] for i in range(reps))
-        start = 0 if direction < 0 else -cw
-        body.append(f'<g class="m{r}" transform="translate({start:.1f} 0)"><g>{copies}</g></g>')
-        if direction < 0:
-            css += f".m{r}>g{{animation:m{r} {dur}s linear infinite}}@keyframes m{r}{{to{{transform:translateX({-cw:.1f}px)}}}}"
-        else:
-            css += f".m{r}>g{{animation:m{r} {dur}s linear infinite}}@keyframes m{r}{{to{{transform:translateX({cw:.1f}px)}}}}"
-    return svg(H, "".join(body), css, "Skills: LangGraph, MCP, RAG, evals, guardrails, Claude API, Ollama, Swift, Python, TypeScript, Next.js, React, OKLCH, TouchDesigner, pygame, AWS.")
-
-
 # ---------------------------------------------------------------------------- proof band
 def proof():
     H = 230
@@ -232,7 +209,7 @@ def footer():
     return svg(H, "".join(body), css, "Open to remote roles and AI projects.")
 
 
-for name, fn in [("header", header), ("marquee", marquee), ("proof", proof), ("footer", footer)]:
+for name, fn in [("header", header), ("proof", proof), ("footer", footer)]:
     data = fn()
     (OUT / f"{name}.svg").write_text(data, encoding="utf-8")
     print(name, len(data) // 1024, "KB")
