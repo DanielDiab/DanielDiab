@@ -12,7 +12,7 @@
 **I build AI agents you can audit, and I test them before they ship.** Evaluation gates,
 guardrails, traces and cost controls, from the ingestion pipeline to the agent people talk to.
 
-Based in Bogotá (UTC−5), open to remote roles and AI projects, in English or Spanish.
+Based in Bogotá (UTC−5). Starting a master’s at Uniandes in January 2027. I answer in English or Spanish.
 
 <img src="assets/proof.svg" width="100%" alt="1st in Colombia at IEEEXtreme 19.0. 6 MCP servers behind one runtime in Charter. 25% lower LLM operating cost for a freelance client. 70+ members in the IEEE chapter I lead.">
 
@@ -114,6 +114,7 @@ Forecast blow-ups **3 → 0**, and Random Forest one-day error on BTC **6.8% →
   100+ person hackathon, and workshops where students build their own agent.
   [The chapter's story](https://danieldiab.github.io/ieee/?ref=github)
 - **Teaching Assistant, Business Systems**, Universidad de los Andes. SAP S/4HANA and Dolibarr ERP/CRM.
+- **Master’s in Systems and Computing Engineering (MISIS)**, Universidad de los Andes. Starting January 2027.
 - **B.Sc. Systems and Computing Engineering**, Universidad de los Andes. Coursework completed
   December 2026, degree expected April 2027.
 
@@ -153,7 +154,7 @@ lead automation that contributed to a **35% increase in client sales**.
 
 </details>
 
-<img src="assets/footer.svg" width="100%" alt="Open to remote roles and AI projects.">
+<img src="assets/footer.svg" width="100%" alt="AI Engineer. Starting a master’s at Uniandes in January 2027.">
 
 <div align="center">
 
