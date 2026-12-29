@@ -196,17 +196,17 @@ def proof():
 def footer():
     H = 270
     body = [f'<rect width="{W}" height="{H}" fill="{INDIGO}"/>']
-    t, _ = text_paths("CONTACT", 48, 54, 15, WHITE, wdth=100, wght=600, track=0.12)
+    t, _ = text_paths("AI ENGINEER", 48, 54, 15, WHITE, wdth=100, wght=600, track=0.12)
     body.append(f'<g opacity=".7">{t}</g>')
-    _, w1, _ = shape("ROLES AND AI PROJECTS", 150, 800, 100)
+    _, w1, _ = shape("UNIANDES IN JANUARY 2027", 150, 800, 100)
     size = (W - 96) / w1 * 100
-    l1, _ = text_paths("OPEN TO REMOTE", 48, 84 + size * 0.95, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.1, step=0.03)
-    l2, _ = text_paths("ROLES AND AI PROJECTS", 48, 84 + size * 1.85, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.3, step=0.03)
+    l1, _ = text_paths("STARTING A MASTER’S AT", 48, 84 + size * 0.95, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.1, step=0.03)
+    l2, _ = text_paths("UNIANDES IN JANUARY 2027", 48, 84 + size * 1.85, size, WHITE, wdth=150, wght=800, cls="rise", delay0=0.3, step=0.03)
     body.append(f'<clipPath id="f1"><rect x="0" y="{84 + size * 0.95 - size * 0.8}" width="{W}" height="{size * 0.84}"/></clipPath>'
                 f'<clipPath id="f2"><rect x="0" y="{84 + size * 1.85 - size * 0.8}" width="{W}" height="{size * 0.84}"/></clipPath>'
                 f'<g clip-path="url(#f1)">{l1}</g><g clip-path="url(#f2)">{l2}</g>')
     css = (f".rise{{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}}@keyframes rise{{from{{transform:translateY({size:.0f}px)}}to{{transform:none}}}}")
-    return svg(H, "".join(body), css, "Open to remote roles and AI projects.")
+    return svg(H, "".join(body), css, "AI Engineer. Starting a master’s at Uniandes in January 2027.")
 
 
 for name, fn in [("header", header), ("proof", proof), ("footer", footer)]:
