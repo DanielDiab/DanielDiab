@@ -26,7 +26,7 @@ Based in Bogotá (UTC−5). Starting a master’s at Uniandes in January 2027. I
 
 **Kith** is an agent for Mac and iPhone over your Calendar, Reminders and Contacts. The app, Siri and MCP clients all pass through one gate, instructions planted in your data are withheld before any model sees them, and nothing is written until you confirm it.
 
-Quality suite **6/10 → 11/11** and red-team **6/6 with 0 writes executed**, on real models with nothing leaving the Mac. <sub>First run: 10 cases. Now: 11 cases and stricter checks. Small sample; runs vary.</sub>
+Quality suite **6/10 → 12/12** and red-team **6/6 with 0 writes executed**, on real models with nothing leaving the Mac. <sub>First run: 10 cases. Now: 12 cases and stricter checks. Small sample; runs vary.</sub>
 
 `Swift` `Foundation Models` `MCP` `Ollama`
 
