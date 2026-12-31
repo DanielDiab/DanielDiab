@@ -5,7 +5,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-danieldiab.github.io-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/?ref=github)
 [![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/Daniel_Diab_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-cda247?style=flat-square&labelColor=1b1b1b)](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez/)
-[![Contact](https://img.shields.io/badge/Contact-Write%20to%20me-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/?ref=github#contact)
+[![Contact](https://img.shields.io/badge/Contact-Write%20to%20me-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/?ref=github#hello)
 
 </div>
 
@@ -15,6 +15,10 @@ guardrails, traces and cost controls, from the ingestion pipeline to the agent p
 Based in Bogotá (UTC−5). Starting a master’s at Uniandes in January 2027. I answer in English or Spanish.
 
 <img src="assets/proof.svg" width="100%" alt="1st in Colombia at IEEEXtreme 19.0. 6 MCP servers behind one runtime in Charter. 25% lower LLM operating cost for a freelance client. 70+ members in the IEEE chapter I lead.">
+
+<a href="tools/sculpture/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sculpture-still.webp"><img src="assets/sculpture.webp" width="100%" alt="An abstract kinetic sculpture: 2,600 gold and cream slats turn from a rippling disc into a sphere, a ring and snow-capped mountains, in a loop."></picture></a>
+
+<sub>2,600 slats, one loop. Made with code, in Three.js.</sub>
 
 ### Work
 
