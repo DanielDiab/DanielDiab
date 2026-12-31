@@ -33,7 +33,7 @@ def inst(wdth, wght):
 
 
 def glyph_d(font, gname):
-    """Path in font units using only M/L/Q/C/Z, so two weights of a glyph stay morphable."""
+    """Path in font units using only M/L/Q/C/Z."""
     gs = font.getGlyphSet()
     rec = DecomposingRecordingPen(gs)
     gs[gname].draw(rec)
@@ -70,7 +70,7 @@ def shape(text, wdth, wght, size, track=0.0):
 
 
 def text_paths(text, x0, base, size, fill, wdth=100, wght=500, track=0.0, anchor="start",
-               cls=None, delay0=0.0, step=0.0, breathe=None):
+               cls=None, delay0=0.0, step=0.0):
     glyphs, width, s = shape(text, wdth, wght, size, track)
     if anchor == "middle":
         x0 -= width / 2
@@ -84,15 +84,7 @@ def text_paths(text, x0, base, size, fill, wdth=100, wght=500, track=0.0, anchor
         if not d:
             continue
         tr = f'transform="translate({x0 + x:.1f} {base}) scale({s:.5f} {-s:.5f})"'
-        anim = ""
-        if breathe and not STATIC:
-            d2 = glyph_d(inst(wdth, breathe), g)
-            same = [c for c in d if c.isalpha()] == [c for c in d2 if c.isalpha()]
-            if same:
-                anim = (f'<animate attributeName="d" dur="5s" begin="{1.6 + i * 0.18:.2f}s" '
-                        f'repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" '
-                        f'keySplines=".45 0 .55 1;.45 0 .55 1" values="{d};{d2};{d}"/>')
-        path = f'<path {tr} d="{d}">{anim}</path>' if anim else f'<path {tr} d="{d}"/>'
+        path = f'<path {tr} d="{d}"/>'
         if cls:
             path = f'<g class="{cls}" style="animation-delay:{delay0 + i * step:.2f}s">{path}</g>'
         parts.append(path)
@@ -107,65 +99,6 @@ def svg(h, body, css, label):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" '
             f'role="img" aria-label="{label}"><title>{label}</title>'
             f"<style>{css}{reduced}</style>{body}</svg>")
-
-
-# ------------------------------------------------------------------------------- header
-def header():
-    H = 440
-    body = [f'<rect width="{W}" height="{H}" fill="{INDIGO}"/>']
-    small = dict(size=15, wdth=100, wght=600, track=0.12)
-    t, _ = text_paths("DANIELDIAB.GITHUB.IO", 48, 62, fill=WHITE, cls="fade", delay0=0.1, **small)
-    body.append(f'<g opacity=".7">{t}</g>')
-    t, _ = text_paths("BOGOTÁ, COLOMBIA", W - 48, 62, fill=WHITE, anchor="end", cls="fade", delay0=0.1, **small)
-    body.append(f'<g opacity=".7">{t}</g>')
-
-    # The name: fits the width, each letter rises out of a mask, then a slow weight wave.
-    _, w1, _ = shape("DANIEL DIAB", 150, 800, 100, -0.01)
-    size = (W - 96) / w1 * 100
-    base = 255
-    name, _ = text_paths("DANIEL DIAB", 48, base, size, WHITE, wdth=150, wght=800, track=-0.01,
-                         cls="rise", delay0=0.25, step=0.06, breathe=520)
-    body.append(f'<clipPath id="nm"><rect x="0" y="{base - size * 0.82}" width="{W}" height="{size * 0.86}"/></clipPath>'
-                f'<g clip-path="url(#nm)">{name}</g>')
-
-    # "AI ENGINEER" and a rotating gold ending, like the portfolio's hero sentence.
-    lead_size, lh = 34, 52
-    lead, lw = text_paths("AI ENGINEER:", 48, 345, lead_size, WHITE, wdth=125, wght=700, cls="fade", delay0=1.0)
-    body.append(lead)
-    words = ["AGENTS", "RAG", "EVALUATION", "GUARDRAILS", "MCP SERVERS", "FULL-STACK"]
-    if STATIC:
-        words = words[:1]
-    stack = []
-    for k, wd in enumerate(words + words[:1]):
-        p, _ = text_paths(wd, 48 + lw + 18, 345 + k * lh, lead_size, GOLD, wdth=125, wght=800)
-        stack.append(p)
-    body.append(f'<clipPath id="wd"><rect x="{48 + lw + 10}" y="{345 - lead_size - 4}" width="700" height="{lead_size + 14}"/></clipPath>'
-                f'<g clip-path="url(#wd)"><g class="roll">{"".join(stack)}</g></g>')
-
-    n, period = len(words), 2.6
-    frames = []
-    for k in range(n):
-        a, b = k / n * 100, (k + 1) / n * 100
-        frames.append(f"{a:.2f}%,{b - 100 / n * 0.18:.2f}%{{transform:translateY({-k * lh}px)}}")
-    frames.append(f"100%{{transform:translateY({-n * lh}px)}}")
-    t, _ = text_paths("BUILDING AGENTS YOU CAN AUDIT", W - 48, 345, 15, WHITE, wdth=100, wght=600,
-                      track=0.12, anchor="end", cls="fade", delay0=1.2)
-    body.append(f'<g opacity=".7">{t}</g>')
-
-    # Gold progress bar that fills once per word, as the portfolio header does per chapter.
-    body.append(f'<rect class="bar" x="0" y="{H - 10}" width="{W}" height="10" fill="{GOLD}"/>')
-    css = (
-        ".rise{animation:rise .9s cubic-bezier(.2,.7,.1,1) both}"
-        f"@keyframes rise{{from{{transform:translateY({size:.0f}px)}}to{{transform:none}}}}"
-        ".fade{animation:fade .8s ease both}@keyframes fade{from{opacity:0}to{opacity:1}}"
-        f".roll{{animation:roll {n * period}s cubic-bezier(.7,0,.2,1) 1.4s infinite}}"
-        f"@keyframes roll{{{''.join(frames)}}}"
-        f".bar{{transform-origin:0 0;animation:bar {period}s linear 1.4s infinite}}"
-        "@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}"
-    )
-    if STATIC:
-        body[-1] = f'<rect x="0" y="{H - 10}" width="{W * 0.6}" height="10" fill="{GOLD}"/>'
-    return svg(H, "".join(body), css, "Daniel Diab. AI engineer: agents, RAG, evaluation, guardrails, MCP servers, full-stack.")
 
 
 # ---------------------------------------------------------------------------- proof band
@@ -209,7 +142,7 @@ def footer():
     return svg(H, "".join(body), css, "AI Engineer. Starting a master’s at Uniandes in January 2027.")
 
 
-for name, fn in [("header", header), ("proof", proof), ("footer", footer)]:
+for name, fn in [("proof", proof), ("footer", footer)]:
     data = fn()
     (OUT / f"{name}.svg").write_text(data, encoding="utf-8")
     print(name, len(data) // 1024, "KB")

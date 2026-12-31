@@ -1,10 +1,17 @@
-<!doctype html><meta charset=utf-8><title>Sculpture</title><style>html,body{margin:0;background:#2d4351;overflow:hidden}canvas{display:block;width:1200px;height:560px}</style>
-<script type="module">
+<!doctype html><meta charset=utf-8><title>Daniel Diab, cover</title><style>
+@font-face{font-family:TT;src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/tiktok-sans@5.3.0/files/tiktok-sans-latin-standard-normal.woff2);font-weight:300 900;font-stretch:75% 150%}
+html,body{margin:0;overflow:hidden}body{width:1280px;height:1150px;background:#2d4351;position:relative;font-family:TT}
+canvas{position:absolute;left:128px;top:474px;width:1440px;height:672px}
+b{position:absolute;left:0;color:#f6f3ec;font-weight:800;font-stretch:150%;line-height:.72;letter-spacing:-.02em;white-space:nowrap}
+#a{font-size:251px;top:54px;left:31px}#z{font-size:376px;top:262px;left:21px}
+p{position:absolute;margin:0;left:46px;top:634px;width:400px;color:#cda247;font-weight:800;font-stretch:130%;font-size:57px;line-height:1.02}
+p span{display:block;color:#f6f3ec;font-weight:600;font-stretch:100%;font-size:40px;line-height:1.22;margin-top:24px;width:350px}
+</style><b id=a>DANIEL</b><b id=z>DIAB</b><p>AI Engineer<span>I build AI agents<br>you can audit,<br>and I test them<br>before they ship.</span></p><script type="module">
 import * as T from 'https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js';
 const W=1200,H=560,N=2600,TAU=Math.PI*2,GA=Math.PI*(3-Math.sqrt(5));
-const r=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setPixelRatio(1.6);r.setSize(W,H,false);
+const r=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(1.6);r.setSize(W,H,false);
 r.shadowMap.enabled=true;r.shadowMap.type=T.PCFSoftShadowMap;document.body.append(r.domElement);
-const s=new T.Scene();s.background=new T.Color('#2d4351');
+const s=new T.Scene();
 const cam=new T.PerspectiveCamera(20.5,W/H,.1,200);
 s.add(new T.HemisphereLight('#dfeaf2','#6b7f8c',1.55));
 const L=new T.DirectionalLight('#fff3dc',2.5);L.position.set(-12,22,14);L.castShadow=true;L.shadow.mapSize.set(4096,4096);L.shadow.radius=5;
@@ -45,7 +52,7 @@ window.draw=(t,only)=>{
   g.rotation.set(ti,0,0);
   const an=.35*Math.sin(TAU*t);cam.position.set(31*Math.sin(an),13.5,31*Math.cos(an));cam.lookAt(0,-.45,0);
   r.render(s,cam);return true};
-draw(0);window.ready=true;
-// open the file to watch it; render.py adds ?render to draw one frame at a time
+draw(0);document.fonts.load('800 100px TT').then(()=>{window.ready=true});
+// open the file to watch it; render_cover.py adds ?render to draw one frame at a time
 if(!location.search.includes('render')){const go=ms=>{draw((ms/14400)%1);requestAnimationFrame(go)};requestAnimationFrame(go)}
 </script>
