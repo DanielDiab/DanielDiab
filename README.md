@@ -1,24 +1,13 @@
-<a href="https://danieldiab.github.io/?ref=github"><img src="assets/header.svg" width="100%" alt="Daniel Diab. AI engineer: agents, RAG, evaluation, guardrails, MCP servers, full-stack."></a>
+<a href="https://danieldiab.github.io/?ref=github"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cover-still.webp"><source media="(max-width: 600px)" srcset="assets/cover-small.webp"><img src="assets/cover.webp" width="100%" alt="Daniel Diab, AI Engineer. I build AI agents you can audit, and I test them before they ship. Below the name, a sculpture of gold and cream slats turns from a disc into a sphere, a ring and snow-capped mountains."></picture></a>
 
-<div align="center">
+<p><a href="https://danieldiab.github.io/?ref=github"><img src="assets/btn-portfolio.svg" width="25%" alt="Portfolio"></a><a href="https://danieldiab.github.io/Daniel_Diab_Resume.pdf"><img src="assets/btn-resume.svg" width="25%" alt="Résumé (PDF)"></a><a href="https://www.linkedin.com/in/daniel-felipe-diab-gonzalez/"><img src="assets/btn-linkedin.svg" width="25%" alt="LinkedIn"></a><a href="https://danieldiab.github.io/?ref=github#hello"><img src="assets/btn-contact.svg" width="25%" alt="Contact"></a></p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-danieldiab.github.io-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/?ref=github)
-[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/Daniel_Diab_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-cda247?style=flat-square&labelColor=1b1b1b)](https://www.linkedin.com/in/daniel-felipe-diab-gonzalez/)
-[![Contact](https://img.shields.io/badge/Contact-Write%20to%20me-cda247?style=flat-square&labelColor=1b1b1b)](https://danieldiab.github.io/?ref=github#hello)
-
-</div>
-
-**I build AI agents you can audit, and I test them before they ship.** Evaluation gates,
-guardrails, traces and cost controls, from the ingestion pipeline to the agent people talk to.
+**Evaluation gates, guardrails, traces and cost controls**, from the ingestion pipeline to the agent
+people talk to.
 
 Based in Bogotá (UTC−5). Starting a master’s at Uniandes in January 2027. I answer in English or Spanish.
 
 <img src="assets/proof.svg" width="100%" alt="1st in Colombia at IEEEXtreme 19.0. 6 MCP servers behind one runtime in Charter. 25% lower LLM operating cost for a freelance client. 70+ members in the IEEE chapter I lead.">
-
-<a href="tools/sculpture/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sculpture-still.webp"><img src="assets/sculpture.webp" width="100%" alt="An abstract kinetic sculpture: 2,600 gold and cream slats turn from a rippling disc into a sphere, a ring and snow-capped mountains, in a loop."></picture></a>
-
-<sub>2,600 slats, one loop. Made with code, in Three.js.</sub>
 
 ### Work
 
@@ -34,7 +23,7 @@ Quality suite **6/10 → 12/12** and red-team **6/6 with 0 writes executed**, on
 
 `Swift` `Foundation Models` `MCP` `Ollama`
 
-[Code](https://github.com/DanielDiab/Kith) · [Case study](https://danieldiab.github.io/work/kith/?ref=github)
+<a href="https://danieldiab.github.io/work/kith/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a> <a href="https://github.com/DanielDiab/Kith"><img src="assets/btn-code.svg" height="36" alt="Code"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -47,7 +36,7 @@ The billing agent passes **15/15 cases** in its own suite. In the last full run 
 
 `Python` `LangGraph` `MCP` `Evals`
 
-[Code](https://github.com/DanielDiab/Charter) · [Case study](https://danieldiab.github.io/work/charter/?ref=github)
+<a href="https://danieldiab.github.io/work/charter/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a> <a href="https://github.com/DanielDiab/Charter"><img src="assets/btn-code.svg" height="36" alt="Code"></a>
 
 </td>
 </tr>
@@ -62,7 +51,7 @@ Open source under MIT, and **installs with one command**. No third-party package
 
 `Python` `TypeScript` `Claude Code plugin`
 
-[Code](https://github.com/DanielDiab/botville) · [Case study](https://danieldiab.github.io/work/botville/?ref=github)
+<a href="https://danieldiab.github.io/work/botville/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a> <a href="https://github.com/DanielDiab/botville"><img src="assets/btn-code.svg" height="36" alt="Code"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -75,7 +64,7 @@ Open source under MIT, and **installs with one command**. No third-party package
 
 `LangGraph` `RAG` `OCR` `Google Cloud`
 
-[Case study](https://danieldiab.github.io/work/senecareader/?ref=github)
+<a href="https://danieldiab.github.io/work/senecareader/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a>
 
 </td>
 </tr>
@@ -90,7 +79,7 @@ Open source under MIT, and **installs with one command**. No third-party package
 
 `React` `TypeScript` `Tailwind` `OKLCH`
 
-[Live](https://chro-matic.vercel.app) · [Case study](https://danieldiab.github.io/work/chromatic/?ref=github)
+<a href="https://danieldiab.github.io/work/chromatic/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a> <a href="https://chro-matic.vercel.app"><img src="assets/btn-live.svg" height="36" alt="Live"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -103,7 +92,7 @@ Forecast blow-ups **3 → 0**, and Random Forest one-day error on BTC **6.8% →
 
 `Python` `scikit-learn` `statsmodels`
 
-[Live](https://stochastic-beta.vercel.app) · [Case study](https://danieldiab.github.io/work/stochastic/?ref=github)
+<a href="https://danieldiab.github.io/work/stochastic/?ref=github"><img src="assets/btn-case.svg" height="36" alt="Case study"></a> <a href="https://stochastic-beta.vercel.app"><img src="assets/btn-live.svg" height="36" alt="Live"></a>
 
 </td>
 </tr>
@@ -132,6 +121,7 @@ lead automation that contributed to a **35% increase in client sales**.
 - **[danieldiab.github.io](https://github.com/DanielDiab/DanielDiab.github.io)**, my portfolio: Next.js, a Three.js exhibition room, and a search box running a hybrid retriever (BM25, concept vectors, rank fusion) in the browser.
 - **[STEPINSIGHT](https://stepinsight.vercel.app)**, an environmental footprint analysis tool: a JavaScript front end over a Python and Jupyter analysis pipeline.
 - **OptiCloud** (course project), microservices on AWS: a Kong gateway routing to NestJS, Spring Boot, Django and FastAPI services inside a VPC.
+- **[The cover of this page](tools/cover/)**, 2,600 slats that never leave the scene, only rearrange. Made with code, in Three.js.
 
 ### Stack
 
